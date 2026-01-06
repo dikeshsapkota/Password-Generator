@@ -1,0 +1,61 @@
+.body{
+    background-color: #f0f0f0;
+    font-family: Arial, sans-serif;
+    text-align: center;
+    padding: 20px;
+   
+
+}
+
+.container{
+    background-color: white;
+    border-radius: 10px;
+    box-shadow: 0 4px 8px rgba(0,0,0,0.1);
+    padding: 20px;
+    margin-top: 50px;
+
+   
+
+}
+
+h1{
+    color: #333;
+}
+
+#btn{
+    background-color: #4CAF50;
+    color: white;
+    border: none;
+    padding: 15px 20px;
+    text-align: center;
+    border-radius: 20px;
+    display: inline-block;
+    font-size: 16px;
+    margin-top: 15px;
+    size: 10px;
+}
+#btn:hover{
+    size:15px;
+    cursor: pointer;
+    transform: scale(1.1);
+    
+}
+
+#copy{
+    background-color: #fdfdfd;
+    color: rgb(0, 0, 0);
+    border:2px solid;
+    padding: 10px 10px;
+    text-align: center;
+    border-radius: 20px;
+    display: inline-block;
+    font-size: 16px;
+    margin-top: 15px;
+    size: 10px;
+}
+#copy:hover{
+    size:15px;
+    cursor: pointer;
+    transform: scale(1.1);
+    
+}
