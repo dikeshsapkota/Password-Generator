@@ -59,3 +59,22 @@ h1{
     transform: scale(1.1);
     
 }
+
+#res-btn{
+    background-color: #fdfdfd;
+    color: rgb(255, 131, 131);
+    border:2px solid;
+    padding: 10px 10px;
+    text-align: center;
+    border-radius: 15px;
+    display: inline-block;
+    font-size: 16px;
+    margin-top: 15px;
+    size: 10px;
+}
+#res-btn:hover{
+    
+    cursor: pointer;
+    transform: scale(1.1);
+    
+}

@@ -2,6 +2,8 @@ const passwordEl=document.getElementById("password");
 const buttonEl=document.getElementById("btn");
 const strengthEl=document.getElementById("strength");
 const copyEl=document.getElementById("copy");
+const restartEl=document.getElementById("res-btn");
+
 //function to generate password
 function generatePassword(){
     const chars="abcdefghijklmnopqrstuvwxyzABCDEFGHIJKLMNOPQRSTUVWXYZ0123456789";
@@ -11,7 +13,7 @@ function generatePassword(){
         const randomIndex=Math.floor(Math.random()*chars.length)
         pwd+=chars[randomIndex];
     }
-    passwordEl.textContent=pwd;
+    passwordEl.textContent+=" - "+pwd;
     checkStrength(pwd);
 }
 //function to copy password
@@ -45,7 +47,13 @@ else if(pwd>=6 && (/[A-Z]/.test(pwd) || /[0-9]/.test(pwd))){
 }
 
 }
+//function to restart
+function restartThis(){
+    passwordEl.textContent="";
+    strebgthEl.textContent="";
 
+}
 
+restartEl.addEventListener("click",restartThis)
 buttonEl.addEventListener("click",generatePassword)
 copyEl.addEventListener("click",copyPassword)
